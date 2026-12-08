@@ -15,6 +15,6 @@ React · TanStack Query · Supabase (Postgres, RLS, pgTAP) · Deno edge function
 
 #### Stack
 
-TypeScript · React · Next.js · TanStack Query · Tailwind CSS · Supabase / Postgres · Firebase · Vitest · Playwright · Vercel
+TypeScript · React · Next.js · TanStack Query · Tailwind CSS · Supabase / Postgres · Vitest · Playwright · Vercel
 
 🌐 [julianorth.de](https://julianorth.de)
