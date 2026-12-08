@@ -11,7 +11,6 @@ React · TanStack Query · Supabase (Postgres, RLS, pgTAP) · Deno edge function
 #### More projects
 
 - **[Frontend Multitool](https://github.com/julian-orth/frontend-multi-tool)** · [live](https://frontend-multi-tool.vercel.app): 15+ privacy-first developer tools (JSON, UUID, Base64, colors) that run entirely in the browser. Next.js 16, React 19, bilingual, WCAG AA.
-- **[PopcornAI](https://github.com/julian-orth/ai-movie-recommender)** · [live](https://popcornai-ai-movie-recommender.vercel.app): AI movie recommendations by mood, with favorites and EN/DE support. React, Firebase, TMDB, Vitest.
 - **[julianorth.de](https://github.com/julian-orth/portfolio-2026)** · [live](https://julianorth.de): my portfolio. Next.js, Tailwind, three languages.
 
 #### Stack
